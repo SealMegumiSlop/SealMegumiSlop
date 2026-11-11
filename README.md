@@ -29,4 +29,5 @@ IF IT HAS TO SHUT DOWN THE FATE OF 70 SEAL'S AND MORE WILL BE AT RISK SPREAD THE
 <img width="1536" height="887" alt="Untitled2381_20261027210451" src="https://github.com/user-attachments/assets/ae5d9a46-42ef-4f66-89df-7afaccae006a" />
 
 <img width="2048" height="300" alt="Untitled2351_20261007153104" src="https://github.com/user-attachments/assets/93abf3b9-10c0-40f5-8436-b31b840a7c67" />
-
+<img width="965" height="1024" alt="Untitled2409_20261111181431" src="https://github.com/user-attachments/assets/b7185c57-3d82-42c2-9b8d-e429045790b0" />
+<img width="2048" height="300" alt="Untitled2351_20261007153050" src="https://github.com/user-attachments/assets/03daf07e-89eb-4856-8eba-382190ac2239" />
